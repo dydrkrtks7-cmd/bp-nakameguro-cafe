@@ -1,29 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://guro-local-info.pbn-builder.xyz/2005/Atom">
 <channel>
-  <title><![CDATA[정보]]></title>
+  <title><![CDATA[가양 가양 풀싸롱 추천 가이드]]></title>
   <link>https://guro-local-info.pbn-builder.xyz</link>
-  <description><![CDATA[정보 - Nakameguro cafe 안내 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 12:16:22 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 12:16:22 GMT</lastBuildDate>
+  <description><![CDATA[가양 풀싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 07:08:58 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 07:08:58 GMT</lastBuildDate>
   <atom:link href="https://guro-local-info.pbn-builder.xyz/feed.xml" rel="self" type="application/rss+xml" />
   
-    
     <item>
-      <title><![CDATA[Nakameguro cafe 안내 처음 알아볼 때 실제로 많이 묻는 질문 5가지]]></title>
-      <link>https://guro-local-info.pbn-builder.xyz/posts/qa-002-js3x8q.html</link>
-      <guid isPermaLink="true">https://guro-local-info.pbn-builder.xyz/posts/qa-002-js3x8q.html</guid>
-      <description><![CDATA[### 포스트 메타정보 포스트 기획 테마: Nakameguro cafe 안내 처음 알아볼 때 실제로 많이 묻는 질문 5가지 백링크 지시: 본문 내러티브 속에서 다음 링크를 자연스러운 발견으로 녹여라: 구글 봇 정밀 검진 및 크롤 버짓 밀착 객보 #### 제목: 창작한 ]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[가양 가양 풀싸롱 추천 가이드 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://guro-local-info.pbn-builder.xyz/</link>
+      <guid isPermaLink="true">https://guro-local-info.pbn-builder.xyz/</guid>
+      <description><![CDATA[가양 풀싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 07:08:58 GMT</pubDate>
     </item>
-    <item>
-      <title><![CDATA[Nakameguro cafe 안내 솔직 후기 — 3개월 써본 사람의 리얼 리뷰]]></title>
-      <link>https://guro-local-info.pbn-builder.xyz/posts/review-002-1koalc6.html</link>
-      <guid isPermaLink="true">https://guro-local-info.pbn-builder.xyz/posts/review-002-1koalc6.html</guid>
-      <description><![CDATA[나카메구로 지역은 도심 속에서 여유로운 시간을 보내기에 아주 적합한 장소입니다. 이곳의 카페들은 저마다 고유한 분위기를 지니고 있으며 강변을 따라 산책을 즐기다가 들르기에 좋은 위치에 자리 잡고 있습니다. 커피의 맛은 물론이고 내부 인테리어나 주변 경관을 고려하여 방문 계획을 세우는 것이 좋습니다. 많은 사람이 찾는 지역인 만큼 주말이나 특정 시간대에는 혼…]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    
 </channel>
 </rss>
